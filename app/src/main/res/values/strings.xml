@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">qrApp</string>
+    <string name="student_info">Хадиулин Дамир Маратович Т-433901-ИСТ</string>
+
+    <string name="btn_scan">Сканировать QR-код</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_ok">ОК</string>
+    <string name="supported_hint">Поддерживаются QR-коды с текстом: house, tree, car, sun (или дом, дерево, машина, солнце)</string>
+
+    <string name="scan_prompt">Наведите камеру на QR-код</string>
+    <string name="scan_cancelled">Сканирование отменено</string>
+    <string name="camera_denied">Без доступа к камере сканировать нельзя</string>
+
+    <string name="unknown_title">Неизвестный QR-код</string>
+    <string name="unknown_message">Содержимое кода: %1$s\n\nДля него в приложении нет экрана.</string>
+
+    <string name="image_desc">Картинка</string>
+
+    <string name="house_title">Дом</string>
+    <string name="house_text">Дом — здание, в котором живут люди. Здесь тепло и уютно, а вечером вся семья собирается за одним столом.</string>
+
+    <string name="tree_title">Дерево</string>
+    <string name="tree_text">Дерево — многолетнее растение с твёрдым стволом и кроной из листьев. Деревья дают тень, чистый воздух и плоды.</string>
+
+    <string name="car_title">Машина</string>
+    <string name="car_text">Машина — транспорт на колёсах, который быстро возит людей и грузы по дорогам.</string>
+
+    <string name="sun_title">Солнце</string>
+    <string name="sun_text">Солнце — ближайшая к нам звезда. Оно даёт Земле свет и тепло, а без него не было бы жизни.</string>
+</resources>
